@@ -1,0 +1,14 @@
+dadosoriginais=[10,20,30]
+dadosreferencia=dadosoriginais
+dadosfalsos=[10,20,30]
+
+if dadosfalsos is dadosoriginais:
+    print("iguais")
+else:
+    print("dados falsos sao diferentes dos dados originais")
+    
+if dadosreferencia is dadosoriginais:
+    print("dados de referencia sao iguais aos dados originais")
+else:
+    print("diferentes")
+    

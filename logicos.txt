@@ -1,0 +1,8 @@
+x=float(input("digite a media de notas"))
+y=float(input("digite a presenca em"))
+
+if x>=7 and y>=75:
+    print("aprovado")
+else:
+    print("reprovado")
+    

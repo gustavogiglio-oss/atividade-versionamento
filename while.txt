@@ -1,0 +1,9 @@
+y=0
+while y == 0:
+    x=str(input("digite sua senha :"))
+    if x=="phyton123":
+        print("acesso permitido")
+        break
+    else:
+        print("acesso negado,digite sua senha novamente")
+

@@ -1,0 +1,20 @@
+numero1=int(input("digite o primeiro numero"))
+numero2=int(input("digite o segundo numero"))
+
+soma = numero1 + numero2
+print(f"a soma e igual a :{soma}")
+
+diferenca= numero1-numero2
+print(f"a diferença e igual a {diferenca}")
+
+produto= numero1*numero2
+print(f"o produto e igual a {produto}")
+
+divisaoreal = numero1/numero2
+print(f"a divisao real e igual a {divisaoreal}")
+
+divisaointeira=numero1/numero2
+print (f"a divisao inteira e igual a {divisaointeira:.0f}")
+
+modulo = numero1 % numero2
+print(f"o modulo e igual a {modulo}")

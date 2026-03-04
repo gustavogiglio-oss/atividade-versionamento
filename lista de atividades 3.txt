@@ -1,0 +1,25 @@
+saldo=1000
+checkpoint=saldo
+x=0
+while x!=1:
+    nomeauditor=str(input("digite o nome do auditor"))
+    if "*"in nomeauditor or "#"  in nomeauditor:
+        print("digite novamente")
+    else:
+        break
+for s in range(4):
+    transacao=float(input("digite o valor da transacao + para credito,-para debito"))
+    if transacao>saldo or transacao*-1>saldo:
+        print("erro , saldo insuficiente")
+        break
+    if transacao>0:
+        saldo-=transacao
+        print("debito")
+        print(f"saldo:{saldo}")
+    else:
+        saldo-=transacao*-1
+        print("credito")
+        print(f"saldo:{saldo}")
+    if transacao>500 or transacao<-500:
+        print("transacao de alto valor")
+    

@@ -1,0 +1,7 @@
+a = [1,2]
+b = [1,2]
+c=a
+if a is c:
+    print("a e c sao iguais")
+if a is not b:
+    print("a e b nao sao iguais")

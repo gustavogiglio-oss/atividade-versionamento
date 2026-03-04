@@ -1,0 +1,22 @@
+saldo=500
+x=1
+while x!=3:
+    x=float(input("digite 1 para depositar, 2 para sacar e 3 para sair"))
+    if x==1:
+        deposito=float(input("digite o quanto deseja depositar"))
+        saldo+=deposito
+        print(f"saldo apos o deposito:{saldo}")
+    elif x==2:
+        saque=float(input("digite o quanto deseja sacar"))
+        saldo-=saque
+        if saldo<0:
+            print("saldo insuficiente")
+            print(f"seu saque maximo e igual a:{saldo+saque}")
+            break
+        else:
+            print(f"saldo apos o saque:{saldo}")
+    else:
+        print(f"saldo:{saldo}")
+        break
+
+    

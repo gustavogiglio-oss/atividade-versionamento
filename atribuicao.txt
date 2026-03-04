@@ -1,0 +1,6 @@
+saldo = 1000
+rendimento=1
+
+saldo+=500
+saldo-=200
+saldo*=2

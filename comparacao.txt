@@ -1,0 +1,6 @@
+x=("ciencia de dados")
+
+if "d" in x:
+    print("d esta nessa frase")
+if "phyton" != "ciencia de dados":
+    print("a palavra phyton nao esta nessa frase")
